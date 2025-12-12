@@ -7,6 +7,7 @@ public class Hooks {
 
     @Before()
     public void setScenario(Scenario scenario) {
+
         Logger.getRootLogger().info("-----------" + scenario.getName() + "-----------");
     }
 

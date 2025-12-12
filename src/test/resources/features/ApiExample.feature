@@ -40,3 +40,7 @@ Feature: Api example
     Examples:
       | jsonName    | statusCode | operation | entity | jsonExpected    | parameters  |
       | exampleJson | 200        | GET       | USER   | usersWithParams | name:Janet  |
+
+##Eli
+#    Scenario Outline:  Add new project
+#      Given: An account created in Clockify and x-api-key '<token>' generated
