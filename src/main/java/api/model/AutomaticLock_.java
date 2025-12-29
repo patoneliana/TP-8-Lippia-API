@@ -1,5 +1,5 @@
-package api.model.workspace; 
-public class AutomaticLock{
+package api.model;
+public class AutomaticLock_ {
     public String changeDay;
     public int dayOfMonth;
     public String firstDay;

@@ -1,0 +1,12 @@
+{
+  "url": "{{base.url}}",
+  "headers": {
+    "X-Api-Key": "{{api-key}}",
+    "Content-Type": "application/json"
+  },
+  "body":{
+  "amount": "{{amount}}",
+  "currency": "{{currency}}"
+  },
+  "endpoint": "/v1/workspaces/{{workspace_id}}/hourly-rate"
+}

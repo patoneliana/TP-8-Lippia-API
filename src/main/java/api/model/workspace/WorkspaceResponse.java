@@ -1,21 +1,20 @@
 package api.model.workspace;
-import lombok.Getter;
-import lombok.Setter;
-import java.util.ArrayList;
-@Getter
-@Setter
 
 public class WorkspaceResponse {
-    public String cakeOrganizationId;
-    public CostRate costRate;
-    public ArrayList<Currency> currencies;
-    public String featureSubscriptionType;
-    public ArrayList<String> features;
-    public HourlyRate hourlyRate;
-    public String id;
-    public String imageUrl;
-    public ArrayList<Membership> memberships;
-    public String name;
-    public Subdomain subdomain;
-    public WorkspaceSettings workspaceSettings;
+    private String id;
+    private String name;
+    private String imageUrl;
+    private WorkspaceSettings workspaceSettings;
+    public String getId() { return id; }
+    public void setId(String id) { this.id = id; }
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getImageUrl() { return imageUrl; }
+    public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
+
+    public WorkspaceSettings getWorkspaceSettings() { return workspaceSettings; }
+    public void setWorkspaceSettings(WorkspaceSettings workspaceSettings) { this.workspaceSettings = workspaceSettings; }
+
 }

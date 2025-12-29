@@ -1,0 +1,7 @@
+{
+  "url": "{{base.url}}",
+  "headers": {
+    "X-Api-Key": "{{api-key}}"
+  },
+  "endpoint": "/v1/workspaces/{{workspace_id}}/projects"
+}
